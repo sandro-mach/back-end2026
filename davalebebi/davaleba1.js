@@ -33,7 +33,7 @@ console.log(sentence);
 console.log(sentence.length);
 // დავალება 3
 "".length; // 0	ცარიელი სტრიქონი
-" ".length; // 1	ინტერვალიც სიმბოლო
+" ".length; // 1	ინტერვალიც სიმბოლოა
 "hello".length; // 5	5 ასო
 "😀".length; // 2	ემოჯი 2 სიმბოლოსგან შედგება
 typeof "5"; // "string"	ბრჭყალებშია, ანუ ტექსტია
